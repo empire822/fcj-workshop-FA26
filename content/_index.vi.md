@@ -21,6 +21,8 @@ chapter: false
 
 &emsp; **Ngành:** Công nghệ Thông tin – Chuyên ngành An toàn thông tin
 
+&emsp; **Lớp:** FCAJ - FPT - Season 4
+
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey (Cloud Architecture & DevSecOps)

@@ -21,6 +21,8 @@ chapter: false
 
 &emsp; **Major:** Information Technology – Information Assurance
 
+&emsp; **Class:** FCAJ - FPT - Season 4
+
 &emsp; **Internship company:** Amazon Web Services Vietnam Co., Ltd.
 
 &emsp; **Internship position:** Workforce Bootcamp - First Cloud AI Journey (Cloud Architecture & DevSecOps)
