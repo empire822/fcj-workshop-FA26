@@ -33,7 +33,7 @@ languageName = "English"
 [[Languages.en.menu.shortcuts]]
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
-url = "https://awsstudygroup.com"
+url = "https://cloudjourney.awsfcaj.com/"
 weight = 20
 
 [[Languages.en.menu.shortcuts]]
@@ -50,7 +50,7 @@ languageName = "Tiếng Việt"
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
-url = "http://awsstudygroup.com"
+url = "https://cloudjourney.awsfcaj.com/"
 weight = 20
 
 [[Languages.vi.menu.shortcuts]]
