@@ -29,8 +29,7 @@ By the end of this workshop, we will have a working SecureTable system deployed 
 
 The workshop also covers testing, monitoring, and resource optimization based on the principles of the **AWS Well-Architected Framework**.
 
-
-#### Content
+#### Contents
 
 1. [System Overview & Architecture](5.1-System-overview/)
 2. [Prerequisites](5.2-Prerequisite/)
