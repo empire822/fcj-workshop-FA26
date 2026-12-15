@@ -54,6 +54,8 @@ Hearing Amazon's CTO explain the decisions behind services I use every day (Dyna
 
 ![Fireside Chat with Dr. Werner Vogels at the AWS HCMC office|500](../../../static/images/4-EventParticipated/event3-fireside-werner.webp)
 
+![Group photo with Dr. Werner Vogels and attendees at the AWS HCMC office|700](../../../static/images/4-EventParticipated/event3-group-photo.webp)
+
 ### Key takeaway
 Technology changes fast, but some principles do not: understand the real problem, design for failure, measure seriously and own what you build. AI is a catalyst; judgment and responsibility remain human.
 

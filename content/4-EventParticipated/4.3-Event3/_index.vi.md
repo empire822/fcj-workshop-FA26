@@ -54,6 +54,8 @@ pre: " <b> 4.3. </b> "
 
 ![Fireside Chat with Dr. Werner Vogels tại văn phòng AWS TP.HCM|500](../../../static/images/4-EventParticipated/event3-fireside-werner.webp)
 
+![Ảnh chụp chung với Dr. Werner Vogels và các bạn tham dự tại văn phòng AWS TP.HCM|700](../../../static/images/4-EventParticipated/event3-group-photo.webp)
+
 ### Bài học rút ra
 Công nghệ thay đổi rất nhanh, nhưng những nguyên tắc như hiểu đúng bài toán, thiết kế để chịu lỗi, đo lường nghiêm túc và chịu trách nhiệm với sản phẩm của mình thì không đổi. AI là chất xúc tác, còn tư duy và trách nhiệm vẫn là phần của con người.
 
